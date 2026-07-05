@@ -1,0 +1,19 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[http]
+	postbuffer = 524288000
+[remote "origin"]
+	url = https://github.com/babalae/better-genshin-impact.git
+	fetch = +refs/heads/main:refs/remotes/origin/main
+[branch "main"]
+	remote = origin
+	merge = refs/heads/main
+	vscode-merge-base = origin/main
+[submodule "Test/BetterGenshinImpact.UnitTest/Assets"]
+	active = true
+	url = https://github.com/huiyadanli/BetterGI.UnitTest.Assets.git
